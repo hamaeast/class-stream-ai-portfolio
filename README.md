@@ -1,5 +1,15 @@
 # Class Stream: a custom classroom app built for a fellow educator
 
+## Start here: from a teacher’s worksheet to an interactive lesson
+
+A colleague already had lesson materials that worked for her middle-school computer science class. She supplied the materials and explained her classroom routine. I designed, built, and tested a Base44 app around that routine, so she could use what she had instead of starting over.
+
+1. [Import a sample worksheet](https://hamaeast.github.io/class-stream-ai-portfolio/#import). The app turns a predictable document format into interactive practice without AI.
+2. [Review an assessment draft](https://hamaeast.github.io/class-stream-ai-portfolio/#cfa). AI drafts questions from selected lessons; the teacher can edit them before students see them.
+3. [Try the scoring walkthrough](https://hamaeast.github.io/class-stream-ai-portfolio/#grade). AI scores practice against the teacher’s answer key, and uncertain attempts go to the teacher for review.
+
+The public demo uses fictional materials and prerecorded AI responses. It is separate from the live classroom app and does not connect to Google Drive. [Education portfolio](https://hamaeast.github.io/education-portfolio/)
+
 Class Stream is a course app for a middle-school **computer science** class. It turns the teacher's existing Google Docs lesson materials into interactive notes, practice worksheets and quizzes. It adds AI-drafted formative assessments and AI scoring of practice work, with the teacher reviewing the results.
 
 **Designed and built by Aspen Ham** (EAST facilitator) in [Base44](https://base44.com) with AI-assisted development, for a colleague's classroom.
